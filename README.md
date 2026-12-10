@@ -4,7 +4,7 @@
 
 ---
 
-## 🎯 Sobre o Projeto
+##  Sobre o Projeto
 
 O **CriptoPoly** adapta a dinâmica clássica de conquista e gerenciamento de propriedades do *Banco Imobiliário* para o universo da Segurança da Informação. Em vez de comprar terrenos comuns, os jogadores atuam como arquitetos de cibersegurança que adquirem infraestruturas digitais (**Blog, Fórum, Rede Social, Loja Virtual, Banco Digital e Nuvem Gov**) e precisam blindá-las gerando chaves criptográficas reais a partir de números primos secretos.
 
@@ -12,7 +12,7 @@ O principal diferencial pedagógico do projeto é **evitar a mecânica de pergun
 
 ---
 
-## 🧠 Conceitos de Criptografia RSA Trabalhados
+##  Conceitos de Criptografia RSA Trabalhados
 
 Ao longo de uma única volta no tabuleiro, os jogadores vivenciam o ciclo completo do algoritmo RSA dividido em **3 níveis de dificuldade**:
 
@@ -24,7 +24,7 @@ Ao longo de uma única volta no tabuleiro, os jogadores vivenciam o ciclo comple
 
 ---
 
-## 📦 Componentes do Jogo Físico
+##  Componentes do Jogo Físico
 
 * **1 Tabuleiro Físico (12 casas):** Contendo início, 6 servidores coloridos, 2 casas de *Ataque & Defesa*, *Rede Livre*, *Vá para Sandbox* e *Sandbox (Quarentena)*, além das áreas centrais de *Banco*, *Gerador de Primos* e *Cartas Ataque & Defesa*.
 * **Gerador de Primos (12 fichas):** Números primos estratégicos (`3, 3, 3, 5, 5, 5, 7, 7, 7, 11, 11, 13`) manipulados em segredo pelos jogadores.
@@ -35,7 +35,7 @@ Ao longo de uma única volta no tabuleiro, os jogadores vivenciam o ciclo comple
 
 ---
 
-## 🕹️ Resumo das Regras
+## Resumo das Regras
 
 1. **Preparação:** Cada jogador recebe **100 Bits** e puxa **3 fichas de primos** às cegas do *Gerador de Primos* (mantendo-as ocultas na mão).
 2. **Compra e Blindagem:** Ao cair em um servidor sem dono e comprá-lo, o jogador escolhe **2 primos** da mão ($p$ e $q$), coloca-os virados para baixo sobre a carta da propriedade e calcula publicamente o módulo $N = p \times q$ (e os demais parâmetros nos níveis Azul e Vermelho).
@@ -46,7 +46,7 @@ Ao longo de uma única volta no tabuleiro, os jogadores vivenciam o ciclo comple
 
 ---
 
-## 📁 Estrutura do Repositório
+##  Estrutura do Repositório
 
 ```text
 ├── docs/
@@ -61,7 +61,7 @@ Ao longo de uma única volta no tabuleiro, os jogadores vivenciam o ciclo comple
 
 ---
 
-## 🧪 Resultados do Playtest
+##  Resultados das Jogadas
 
 Durante os testes realizados com colegas da turma, observamos dois comportamentos centrais que validaram o design educacional do jogo:
 * **Percepção prática do tamanho da chave:** Chaves geradas com primos pequenos (como $p=3, q=5 \rightarrow N=15$) eram fatoradas em poucos segundos pelos oponentes, enquanto chaves com primos maiores ($p=7, q=11 \rightarrow N=77$ ou $p=11, q=13 \rightarrow N=143$) resistiam aos ataques de 15 segundos, demonstrando na prática por que o RSA real exige números primos de centenas de dígitos.
@@ -69,6 +69,7 @@ Durante os testes realizados com colegas da turma, observamos dois comportamento
 
 ---
 
-## 👥 Autoras
+##  Autoras
+Ana Paula Maia Bezerra e Rafaela Oliveira de Lima
 
-Projeto desenvolvido para a disciplina de **Segurança da Informação / Criptografia** (Prof. Pedro Girotto).
+Projeto desenvolvido para a disciplina de ** Resolução discreta de Problemas ** (Prof. Pedro Girotto).
